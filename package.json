@@ -1,7 +1,7 @@
 {
   "name": "mostafa-mohamed-portfolio",
   "version": "1.0.0",
-  "description": "Mostafa Mohamed Elsayed — Flutter Developer & Computer Engineer Portfolio",
+  "description": "Mostafa Mohamed Elsayed — Computer & Software Engineer Portfolio",
   "scripts": {
     "build": "bash build.sh"
   },

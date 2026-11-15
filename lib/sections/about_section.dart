@@ -8,22 +8,14 @@ class AboutSection extends StatelessWidget {
   const AboutSection({super.key});
 
   static const List<_Skill> _skills = [
-    _Skill('Flutter', 0.95, AppTheme.flutterBlueLight),
-    _Skill('Dart', 0.92, AppTheme.flutterBlueDark),
-    _Skill('REST APIs & Networking', 0.90, Color(0xFF2EA043)),
-    _Skill('Git & GitHub', 0.90, Color(0xFFF05133)),
-    _Skill('State Management (Provider / BLoC)', 0.89, AppTheme.flutterBlueDark),
-    _Skill('BLE / Bluetooth & Wi-Fi Direct', 0.88, AppTheme.dartTeal),
-    _Skill('TCP Sockets & P2P Protocols', 0.86, Color(0xFF6E40C9)),
-    _Skill('Firebase & Cloud Services', 0.85, Color(0xFFF57C00)),
-    _Skill('IoT & Hardware Integration', 0.84, AppTheme.dartTeal),
-    _Skill('TinyML & Audio Streaming', 0.78, Color(0xFF512BD4)),
-  ];
-
-  static const List<String> _chips = [
-    'Flutter', 'Dart', 'BLE', 'Wi-Fi Direct', 'TCP Sockets', 'Firebase',
-    'REST APIs', 'Provider', 'BLoC', 'Git', 'IoT', 'TinyML',
-    'Android', 'iOS', 'Flutter Web', 'Audio Streaming', 'Embedded Systems',
+    _Skill('Flutter & Cross-Platform (iOS/Android)', 0.95, AppTheme.flutterBlueLight),
+    _Skill('Dart & TypeScript', 0.93, AppTheme.flutterBlueDark),
+    _Skill('Next.js, React & Tailwind CSS', 0.90, AppTheme.dartTeal),
+    _Skill('Supabase, PostgreSQL & RLS/RBAC', 0.90, Color(0xFF2EA043)),
+    _Skill('BLE, Nearby Connections & Wi-Fi Direct', 0.88, Color(0xFF6E40C9)),
+    _Skill('TCP Sockets & Offline P2P Protocols', 0.88, Color(0xFF512BD4)),
+    _Skill('REST APIs & .NET Backend', 0.86, Color(0xFFF57C00)),
+    _Skill('AI-Assisted Dev & Modern Tools', 0.92, Color(0xFFF05133)),
   ];
 
   @override
@@ -79,7 +71,7 @@ class AboutSection extends StatelessWidget {
         const SizedBox(width: 56),
         Expanded(
           flex: 7,
-          child: _SkillBars(skills: _skills, chips: _chips, visible: visible),
+          child: _SkillBars(skills: _skills, visible: visible),
         ),
       ],
     );
@@ -90,7 +82,7 @@ class AboutSection extends StatelessWidget {
       children: [
         _BioCard(visible: visible),
         const SizedBox(height: 40),
-        _SkillBars(skills: _skills, chips: _chips, visible: visible),
+        _SkillBars(skills: _skills, visible: visible),
       ],
     );
   }
@@ -155,51 +147,130 @@ class _BioCard extends StatelessWidget {
                 ),
               ),
             ),
-          ).animate(target: visible ? 1 : 0)
+          )
+              .animate(target: visible ? 1 : 0)
               .fadeIn(duration: 600.ms, delay: 200.ms)
               .scale(begin: const Offset(0.7, 0.7), end: const Offset(1, 1)),
 
           const SizedBox(height: 24),
 
           Text(
-            'Computer Engineering graduate from Egypt with a passion for pushing the boundaries of what mobile apps can do.',
+            'Software Engineer and Computer Engineering graduate building cross-platform mobile apps with Flutter and full-stack web platforms with Next.js, TypeScript, and Supabase. Experienced in BLE and TCP/IP communication, offline peer-to-peer networking, secure database design (RLS, RBAC), and AI-assisted development, with strong communication skills.',
             style: const TextStyle(
               color: AppTheme.textSecondary,
               fontSize: 15,
               height: 1.75,
             ),
-          ).animate(target: visible ? 1 : 0)
+          )
+              .animate(target: visible ? 1 : 0)
               .fadeIn(duration: 600.ms, delay: 300.ms),
 
-          const SizedBox(height: 16),
-
-          Text(
-            'I specialize in mobile-to-hardware integration — connecting smartphones to embedded systems via BLE and TCP, building IoT pipelines, and delivering polished cross-platform Flutter applications.',
-            style: const TextStyle(
-              color: AppTheme.textSecondary,
-              fontSize: 15,
-              height: 1.75,
-            ),
-          ).animate(target: visible ? 1 : 0)
-              .fadeIn(duration: 600.ms, delay: 400.ms),
-
           const SizedBox(height: 24),
+
+          // Education & Certification card
+          Container(
+            padding: const EdgeInsets.all(16),
+            decoration: BoxDecoration(
+              color: AppTheme.surfaceElevated,
+              borderRadius: BorderRadius.circular(14),
+              border: Border.all(color: AppTheme.border),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Icon(Icons.school_outlined,
+                        size: 18, color: AppTheme.flutterBlueLight),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          const Text(
+                            'B.Sc. Computer Engineering (2026)',
+                            style: TextStyle(
+                              color: AppTheme.textPrimary,
+                              fontSize: 13,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                          const SizedBox(height: 2),
+                          const Text(
+                            'Bihira Higher Institute of Engineering and Technology (Graduation Project: A+)',
+                            style: TextStyle(
+                              color: AppTheme.textSecondary,
+                              fontSize: 12,
+                              height: 1.4,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+                const Padding(
+                  padding: EdgeInsets.symmetric(vertical: 10),
+                  child: Divider(color: AppTheme.border, height: 1),
+                ),
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Icon(Icons.workspace_premium_outlined,
+                        size: 18, color: AppTheme.dartTeal),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          const Text(
+                            'Certification',
+                            style: TextStyle(
+                              color: AppTheme.textPrimary,
+                              fontSize: 13,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                          const SizedBox(height: 2),
+                          const Text(
+                            'The Complete Flutter Development Bootcamp with Dart (Udemy)',
+                            style: TextStyle(
+                              color: AppTheme.textSecondary,
+                              fontSize: 12,
+                              height: 1.4,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          )
+              .animate(target: visible ? 1 : 0)
+              .fadeIn(duration: 600.ms, delay: 450.ms),
+
+          const SizedBox(height: 20),
 
           // Detail chips
           Wrap(
             spacing: 10,
             runSpacing: 10,
-            children: [
+            children: const [
               _DetailChip(icon: Icons.location_on_outlined, label: 'Egypt'),
-              _DetailChip(icon: Icons.school_outlined, label: 'Computer Engineering'),
-              _DetailChip(icon: Icons.bluetooth, label: 'BLE Expert'),
-              _DetailChip(icon: Icons.devices_other, label: 'IoT'),
+              _DetailChip(icon: Icons.code_rounded, label: 'Full-Stack & Mobile'),
+              _DetailChip(icon: Icons.bluetooth, label: 'Specializing in BLE'),
+              _DetailChip(icon: Icons.devices_other, label: 'IoT & Hardware'),
             ],
-          ).animate(target: visible ? 1 : 0)
+          )
+              .animate(target: visible ? 1 : 0)
               .fadeIn(duration: 600.ms, delay: 500.ms),
         ],
       ),
-    ).animate(target: visible ? 1 : 0)
+    )
+        .animate(target: visible ? 1 : 0)
         .fadeIn(duration: 700.ms, delay: 100.ms)
         .slideX(begin: -0.1, end: 0);
   }
@@ -217,7 +288,8 @@ class _DetailChip extends StatelessWidget {
       decoration: BoxDecoration(
         color: AppTheme.flutterBlueDark.withValues(alpha: 0.12),
         borderRadius: BorderRadius.circular(8),
-        border: Border.all(color: AppTheme.flutterBlueDark.withValues(alpha: 0.3)),
+        border: Border.all(
+            color: AppTheme.flutterBlueDark.withValues(alpha: 0.3)),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
@@ -245,14 +317,19 @@ class _Skill {
   const _Skill(this.name, this.level, this.color);
 }
 
+class _SkillCategory {
+  final String title;
+  final IconData icon;
+  final List<String> skills;
+  const _SkillCategory(this.title, this.icon, this.skills);
+}
+
 class _SkillBars extends StatefulWidget {
   final List<_Skill> skills;
-  final List<String> chips;
   final bool visible;
 
   const _SkillBars({
     required this.skills,
-    required this.chips,
     required this.visible,
   });
 
@@ -263,29 +340,52 @@ class _SkillBars extends StatefulWidget {
 class _SkillBarsState extends State<_SkillBars> {
   String? _selectedChip;
 
+  static const List<_SkillCategory> _categories = [
+    _SkillCategory('Languages', Icons.code_rounded, [
+      'Dart', 'TypeScript', 'JavaScript', 'Python',
+    ]),
+    _SkillCategory('Mobile', Icons.phone_android_rounded, [
+      'Flutter', 'Cross-Platform iOS & Android', 'Provider', 'Dio', 'Clean Architecture',
+    ]),
+    _SkillCategory('Web', Icons.web_rounded, [
+      'Next.js', 'React', 'Tailwind CSS', 'shadcn/ui', 'Framer Motion', 'Zod', 'React Hook Form', 'i18n (AR/EN)',
+    ]),
+    _SkillCategory('Backend & Databases', Icons.storage_rounded, [
+      'Supabase', 'PostgreSQL', 'Row-Level Security', 'Firebase', 'REST APIs', '.NET REST API', 'JWT', 'Docker',
+    ]),
+    _SkillCategory('Hardware & IoT', Icons.memory_rounded, [
+      'BLE', 'Google Nearby Connections API', 'Wi-Fi Direct', 'TCP Sockets', 'Arduino', 'TinyML',
+    ]),
+    _SkillCategory('Tools & AI', Icons.psychology_outlined, [
+      'Git', 'GitHub', 'Vercel', 'Google Gemini API', 'Claude Code', 'Windsurf', 'Antigravity', 'Android Studio Gemini',
+    ]),
+  ];
+
   bool _isSkillHighlighted(String skillName) {
     if (_selectedChip == null) return false;
     final chip = _selectedChip!.toLowerCase();
     final skill = skillName.toLowerCase();
 
-    if (chip == 'flutter') return skill.contains('flutter');
-    if (chip == 'dart') return skill.contains('dart');
-    if (chip == 'ble' || chip == 'wi-fi direct') {
-      return skill.contains('ble') || skill.contains('bluetooth') || skill.contains('wi-fi');
+    if (chip == 'dart' || chip == 'typescript' || chip == 'javascript' || chip == 'python') {
+      return skill.contains('dart') || skill.contains('typescript');
     }
-    if (chip == 'tcp sockets') return skill.contains('tcp') || skill.contains('sockets');
-    if (chip == 'firebase') return skill.contains('firebase');
-    if (chip == 'rest apis') return skill.contains('rest');
-    if (chip == 'provider' || chip == 'bloc') return skill.contains('state management');
-    if (chip == 'git') return skill.contains('git');
-    if (chip == 'iot' || chip == 'embedded systems') {
-      return skill.contains('iot') || skill.contains('hardware');
+    if (chip == 'flutter' || chip.contains('cross-platform') || chip == 'provider' || chip == 'dio' || chip.contains('clean architecture')) {
+      return skill.contains('flutter') || skill.contains('cross-platform');
     }
-    if (chip == 'tinyml' || chip == 'audio streaming') {
-      return skill.contains('tinyml') || skill.contains('audio');
+    if (chip.contains('next.js') || chip == 'react' || chip.contains('tailwind') || chip.contains('shadcn') || chip.contains('framer') || chip == 'zod' || chip.contains('hook form') || chip.contains('i18n')) {
+      return skill.contains('next.js') || skill.contains('react');
     }
-    if (chip == 'android' || chip == 'ios' || chip == 'flutter web') {
-      return skill.contains('flutter') || skill.contains('dart');
+    if (chip.contains('supabase') || chip.contains('postgresql') || chip.contains('security') || chip == 'firebase' || chip.contains('rest') || chip == 'jwt' || chip == 'docker') {
+      return skill.contains('supabase') || skill.contains('postgresql') || skill.contains('rest');
+    }
+    if (chip == 'ble' || chip.contains('nearby') || chip.contains('wi-fi') || chip.contains('arduino') || chip.contains('tinyml')) {
+      return skill.contains('ble') || skill.contains('nearby');
+    }
+    if (chip.contains('tcp') || chip.contains('sockets')) {
+      return skill.contains('tcp') || skill.contains('p2p');
+    }
+    if (chip == 'git' || chip == 'github' || chip == 'vercel' || chip.contains('gemini') || chip.contains('claude') || chip.contains('windsurf') || chip.contains('antigravity') || chip.contains('android studio')) {
+      return skill.contains('tools') || skill.contains('ai');
     }
 
     return skill.contains(chip);
@@ -294,7 +394,7 @@ class _SkillBarsState extends State<_SkillBars> {
   void _onChipTapped(String label) {
     setState(() {
       if (_selectedChip == label) {
-        _selectedChip = null; // Toggle off if already selected
+        _selectedChip = null;
       } else {
         _selectedChip = label;
       }
@@ -341,7 +441,8 @@ class _SkillBarsState extends State<_SkillBars> {
                         ),
                       ),
                       const SizedBox(width: 4),
-                      const Icon(Icons.close_rounded, size: 13, color: AppTheme.flutterBlueLight),
+                      const Icon(Icons.close_rounded,
+                          size: 13, color: AppTheme.flutterBlueLight),
                     ],
                   ),
                 ),
@@ -366,7 +467,7 @@ class _SkillBarsState extends State<_SkillBars> {
         Row(
           children: [
             const Text(
-              'Technologies',
+              'Skills & Technologies',
               style: TextStyle(
                 color: AppTheme.textPrimary,
                 fontSize: 18,
@@ -384,30 +485,60 @@ class _SkillBarsState extends State<_SkillBars> {
             ),
           ],
         ),
-        const SizedBox(height: 16),
-        Wrap(
-          spacing: 10,
-          runSpacing: 10,
-          children: widget.chips.asMap().entries.map((e) {
-            final isSelected = _selectedChip == e.value;
-            return _TechChip(
-              label: e.value,
-              isSelected: isSelected,
-              onTap: () => _onChipTapped(e.value),
-            )
-                .animate(target: widget.visible ? 1 : 0)
-                .fadeIn(
-                  duration: 400.ms,
-                  delay: Duration(milliseconds: 600 + e.key * 40),
-                )
-                .scale(
-                  begin: const Offset(0.8, 0.8),
-                  end: const Offset(1, 1),
-                );
-          }).toList(),
-        ),
+        const SizedBox(height: 18),
+        ..._categories.asMap().entries.map((catEntry) {
+          final cat = catEntry.value;
+          final catIndex = catEntry.key;
+          return Padding(
+            padding: const EdgeInsets.only(bottom: 18),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Icon(cat.icon, size: 14, color: AppTheme.flutterBlueLight),
+                    const SizedBox(width: 8),
+                    Text(
+                      cat.title,
+                      style: const TextStyle(
+                        color: AppTheme.textPrimary,
+                        fontSize: 13,
+                        fontWeight: FontWeight.w600,
+                        letterSpacing: 0.2,
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 10),
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 8,
+                  children: cat.skills.asMap().entries.map((e) {
+                    final isSelected = _selectedChip == e.value;
+                    return _TechChip(
+                      label: e.value,
+                      isSelected: isSelected,
+                      onTap: () => _onChipTapped(e.value),
+                    )
+                        .animate(target: widget.visible ? 1 : 0)
+                        .fadeIn(
+                          duration: 400.ms,
+                          delay: Duration(
+                              milliseconds: 500 + catIndex * 50 + e.key * 25),
+                        )
+                        .scale(
+                          begin: const Offset(0.85, 0.85),
+                          end: const Offset(1, 1),
+                        );
+                  }).toList(),
+                ),
+              ],
+            ),
+          );
+        }),
       ],
-    ).animate(target: widget.visible ? 1 : 0)
+    )
+        .animate(target: widget.visible ? 1 : 0)
         .fadeIn(duration: 700.ms, delay: 100.ms)
         .slideX(begin: 0.1, end: 0);
   }
@@ -688,4 +819,3 @@ class _TechChipState extends State<_TechChip> {
     );
   }
 }
-

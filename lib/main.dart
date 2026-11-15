@@ -21,7 +21,7 @@ class PortfolioApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Mostafa Mohamed Elsayed | Flutter Developer',
+      title: 'Mostafa Mohamed Elsayed | Computer & Software Engineer',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.darkTheme,
       home: const PortfolioPage(),

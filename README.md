@@ -1,11 +1,14 @@
-# 🚀 Mostafa Mohamed Elsayed — Flutter Developer Portfolio
+# 🚀 Mostafa Mohamed Elsayed — Computer & Software Engineer Portfolio
 
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)
+[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
 [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-A responsive, high-performance web portfolio built with **Flutter Web**. Designed specifically around the Flutter & Dart brand aesthetics with a dark-mode palette (`#0D1117`), featuring serverless contact form integration via **EmailJS**, interactive technology chips with dynamic skill-bar highlighting, and mobile/desktop cross-platform responsiveness.
+A responsive, high-performance web portfolio built with **Flutter Web**. Designed with a dark-mode palette (`#0D1117`), featuring serverless contact form integration via **EmailJS**, interactive technology chips with dynamic skill-bar highlighting, categorized project cards with animated filtering (All / Mobile / Web), and mobile/desktop cross-platform responsiveness.
 
 ---
 
@@ -18,23 +21,33 @@ A responsive, high-performance web portfolio built with **Flutter Web**. Designe
 ## ✨ Key Features
 
 ### 1. 🎯 Hero Section
-* **Infinite Typewriter Animation**: Cycles dynamically through professional titles with smooth typing, reading pause, and backspacing loops.
+* **Professional Positioning**: "Computer & Software Engineer" title with dynamic typewriter subtitle cycling "Flutter & Full-Stack Developer".
 * **Canvas-Painted Particle System**: Lightweight floating particles with code symbols (`<>`, `{}`, `Dart`, `void`, `=>`), adaptively scaled down on mobile for 60fps performance.
 * **Direct CV Download**: Instant access to PDF resume with external application launch.
 
 ### 2. 👨‍💻 About Me & Interactive Skills Matrix
-* **Interactive Tech Chips**: Tap any chip (e.g. `Flutter`, `BLE`, `Wi-Fi Direct`, `TCP Sockets`, `Firebase`, `Provider`, `TinyML`) to immediately highlight the matching skill bar with glowing ambient color shadows and active indicators.
-* **Real Project-Backed Skill Percentages**: Derived from real open-source architectures on GitHub.
-* **Profile Photo**: Circular glowing border with blue ambient illumination and fallback handling.
+* **Professional Bio**: Software Engineer and Computer Engineering graduate building cross-platform mobile apps with Flutter and full-stack web platforms with Next.js, TypeScript, and Supabase.
+* **Education & Certification**: B.Sc. Computer Engineering (2026), Bihira Higher Institute of Engineering and Technology (Graduation Project: A+). Certification: The Complete Flutter Development Bootcamp with Dart (Udemy).
+* **Grouped Technical Skills & Chips**:
+  * **Languages**: Dart, TypeScript, JavaScript, Python
+  * **Mobile**: Flutter, Cross-Platform iOS & Android, Provider, Dio, Clean Architecture
+  * **Web**: Next.js, React, Tailwind CSS, shadcn/ui, Framer Motion, Zod, React Hook Form, i18n (AR/EN)
+  * **Backend & Databases**: Supabase, PostgreSQL, Row-Level Security, Firebase, REST APIs, .NET REST API, JWT, Docker
+  * **Hardware & IoT**: BLE, Google Nearby Connections API, Wi-Fi Direct, TCP Sockets, Arduino, TinyML
+  * **Tools & AI**: Git, GitHub, Vercel, Google Gemini API, Claude Code, Windsurf, Antigravity, Android Studio Gemini
+* **Interactive Highlighting**: Tap any tech chip to dynamically highlight its corresponding skill bar with glowing ambient illumination.
 
 ### 3. 💼 Featured Projects
-* **[Weave](https://github.com/MostafaMo426/Weave)** — Off-Grid Decentralized P2P Chat using Flutter, Google Nearby Connections, BLE discovery, and Wi-Fi Direct (SoftAP) with serverless cluster topology.
-* **Lanco** — IoT & Smart Hardware integration via TCP/Raw Sockets, embedded communication, and mobile-to-hardware data pipelines.
-* **EdgeVoice** — On-device TinyML / Audio processing, DSP, and BLE peripheral communication.
-* **"View All Projects on GitHub"**: Integrated action button linking to [@MostafaMo426](https://github.com/MostafaMo426).
+Includes animated project filtering (**All / Mobile / Web**) with instant response and no layout jump:
+* **[Weave](https://github.com/MostafaMo426/Weave)** (Mobile) — Off-Grid P2P Chat App | Flutter, Dart, Google Nearby Connections API | Nov 2025 – Dec 2025. BLE discovery upgraded to Wi-Fi Direct (SoftAP) up to 80m.
+* **[Lanco](https://github.com/MostafaMo426/Lanco)** (Mobile) — LAN Offline Chat Application | Flutter, Dart, TCP Sockets | Dec 2025 – Jan 2026. 100% offline Host/Client TCP sockets with bilingual EN/AR (RTL) messaging.
+* **[EdgeVoice](https://github.com/MostafaMo426/EdgeVoice)** (Mobile) — AI Smart Home App | Flutter, Dart, BLE, .NET REST API, Provider | Feb 2026 – May 2026. Graduation Project (Grade: A+).
+* **[PetroProf](https://petroprof.vercel.app)** (Web) — B2B Rope Access Training & Manpower Platform | Next.js, TypeScript, Supabase | 2026. B2B SaaS portal with Gemini AI integration and Vercel deployment.
+* **[RopeLink](https://ropelink.vercel.app)** (Web) — Industrial Manpower Marketplace | Next.js 16, React 19, Supabase, PostgreSQL | 2026. Bilingual (AR/EN) marketplace with weighted matching and 62 automated tests.
+* **Action Buttons**: Mobile cards link to GitHub; Web cards link to Live Demo; integrated "View All Projects on GitHub" link below.
 
 ### 4. 🌐 Connect & Socials
-* Direct cards for **GitHub** (with GitHub brand orange gradient), **LinkedIn**, and **WhatsApp** (`wa.me`) using `LaunchMode.externalApplication`.
+* Direct cards for **GitHub**, **LinkedIn**, and **WhatsApp** (`wa.me`) using `LaunchMode.externalApplication`.
 
 ### 5. 📬 Serverless EmailJS Contact Form
 * **EmailJS Integration**: Direct email dispatch without requiring a backend server.

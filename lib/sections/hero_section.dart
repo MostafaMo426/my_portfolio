@@ -16,7 +16,7 @@ class HeroSection extends StatefulWidget {
 
 class _HeroSectionState extends State<HeroSection> {
   static const List<String> _titles = [
-    'Flutter Developer & Computer Engineer',
+    'Flutter & Full-Stack Developer',
   ];
 
   int _titleIndex = 0;
@@ -212,7 +212,26 @@ class _HeroSectionState extends State<HeroSection> {
                       .fadeIn(duration: 700.ms, delay: 400.ms)
                       .slideY(begin: 0.3, end: 0),
 
-                  const SizedBox(height: 16),
+                  const SizedBox(height: 14),
+
+                  // Title
+                  Text(
+                    'Computer & Software Engineer',
+                    textAlign: isMobile ? TextAlign.center : TextAlign.start,
+                    style: TextStyle(
+                      fontSize: size.width < 360
+                          ? 18
+                          : (size.width < 600 ? 22 : 28),
+                      fontWeight: FontWeight.w700,
+                      color: AppTheme.textPrimary,
+                      letterSpacing: -0.5,
+                    ),
+                  )
+                      .animate()
+                      .fadeIn(duration: 650.ms, delay: 550.ms)
+                      .slideY(begin: 0.2, end: 0),
+
+                  const SizedBox(height: 12),
 
                   // Typewriter subtitle
                   FittedBox(

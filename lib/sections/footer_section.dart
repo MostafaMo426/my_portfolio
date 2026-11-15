@@ -62,7 +62,7 @@ class FooterSection extends StatelessWidget {
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  'Flutter Developer & Computer Engineer · Egypt',
+                  'Computer & Software Engineer · Egypt',
                   style: const TextStyle(
                     color: AppTheme.textMuted,
                     fontSize: 12,
