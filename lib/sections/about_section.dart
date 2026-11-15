@@ -356,8 +356,8 @@ class _SkillBarsState extends State<_SkillBars> {
     _SkillCategory('Hardware & IoT', Icons.memory_rounded, [
       'BLE', 'Google Nearby Connections API', 'Wi-Fi Direct', 'TCP Sockets', 'Arduino', 'TinyML',
     ]),
-    _SkillCategory('Tools & AI', Icons.psychology_outlined, [
-      'Git', 'GitHub', 'Vercel', 'Google Gemini API', 'Claude Code', 'Windsurf', 'Antigravity', 'Android Studio Gemini',
+    _SkillCategory('Tools', Icons.psychology_outlined, [
+      'Git', 'GitHub', 'Vercel', 'Google Gemini API',
     ]),
   ];
 
