@@ -15,7 +15,7 @@ class AboutSection extends StatelessWidget {
     _Skill('BLE, Nearby Connections & Wi-Fi Direct', 0.88, Color(0xFF6E40C9)),
     _Skill('TCP Sockets & Offline P2P Protocols', 0.88, Color(0xFF512BD4)),
     _Skill('REST APIs & .NET Backend', 0.86, Color(0xFFF57C00)),
-    _Skill('AI-Assisted Dev & Modern Tools', 0.92, Color(0xFFF05133)),
+    _Skill('Modern Tools', 0.92, Color(0xFFF05133)),
   ];
 
   @override
