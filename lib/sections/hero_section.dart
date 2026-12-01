@@ -78,7 +78,7 @@ class _HeroSectionState extends State<HeroSection> {
   }
 
   Future<void> _downloadCV() async {
-    final uri = Uri.parse('https://pdflink.to/bb5c5602/');
+    final uri = Uri.parse('https://shy-brook-831.linkyhost.page');
     if (await canLaunchUrl(uri)) {
       await launchUrl(uri, mode: LaunchMode.externalApplication);
     }
